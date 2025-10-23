@@ -1,0 +1,88 @@
+Supervised Learning:
+ 	The model learns the pattern with labelled dataset which has feature and label.
+
+Weight - each individual feature have weights to show which feature is important and contribute/lead more on training and better accuracy
+
+Example: Student Marks Prediction
+feat: hours, attendance
+label: marks
+
+marks = (hour * hour_weight) + (attendance * attendence_weight) + b
+
+if hour_weight = 5 and attendance_weight = 2:
+ 	marks = (5 * 5) + (70 * 2) = 165
+
+ 	actual mark = 168
+ 	predicted = 165
+
+then hour_weight contribute more on training to get high accuracy.
+
+Bias - bias a value that may added to every feature while training, it's is optional and only add in some cases like hour = 0 and attendance = 0, then bias is applied over this current feature.
+
+Weights and Bias are important to reduce loss(loss is a single number that measure overall "badness" of model performance).
+
+Example:
+
+-> Even if Hours=0 and Attendance=0, Bias might be 10 → marks start at 10.
+
+-> Learnt automatically along with weights.
+
+Error - difference between actual and predicted values
+
+error = actual mark - predicted mark
+
+Example: Actual marks = 65, Predicted = 60 → Error = 5
+
+
+Loss - it's is used to adjust weights over the training period, it utilizes the error value by squaring and get average of them. A single number representing how bad the model is overall by squaring and calculate average of them.
+
+
+Learning  Workflow:
+ 	Start with random weights and apply to each feature's data -> predict output -> calculate error -> calculate loss -> adjust weight and bias to reduce loss.
+
+
+===================================================
+Error = Actual - Predicted
+
+Example:
+
+Actual marks = 65, Predicted = 60 → Error = 5
+
+Actual marks = 50, Predicted = 55 → Error = -5
+
+Error can be positive or negative, depending on whether the prediction is below or above the actual value.
+---
+Loss = Average(Error² for all examples)
+
+Example (3 students):
+
+Errors = [5, -5, 3] → Squared = [25, 25, 9] → Average = (25+25+9)/3 = 19.67
+
+Squaring ensures all errors are positive and bigger mistakes are penalized more.
+===================================================
+
+
+Analogy:
+
+Weights -> how strong each feature pulls the prediction
+
+Bias -> starting point / baseline
+
+Error -> “how far off we are”
+
+Loss -> “overall score of mistakes”
+
+Learning -> adjusting weights and bias to minimize mistakes
+
+
+
+
+
+
+
+Fit -> imputing mean, mode, std for all columns and get average and stored in Impute Object in memory.
+Transform -> applies those in memory mean to all NaN values which is replacing NaN field with those mean.
+
+fit_transform() - Does both fit and transform on same dataset.
+
+We can fit one dataset and apply those mean to other dataset.

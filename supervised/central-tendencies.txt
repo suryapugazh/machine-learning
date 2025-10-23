@@ -1,0 +1,25 @@
+Mean -> sum of values divided by no. of. values
+1 + 2 + 3 + 4 + 5 = (1+2+3+4+5) / 5 => 3
+
+Median -> middle value in the list of numbers.
+	  it should be numerical order from small to large
+	  if it's odd, easy to take central value
+	  if it's even, add central two value and divide by 2
+ODD: 1 + 2 + 3 + 4 + 5 => 3
+EVEN: 1 + 2 + 3 + 4 + 5 + 6 => (3 + 4) / 2 => 3.5
+
+Mode -> the value that occurs most often
+	if the list have no repeated, then there's no mode for list
+1 + 2 + 3 + 4 + 5 + 1 => 1 (it occurs 2 times) => mode is 1
+1 + 2 + 3 + 4 + 2 + 1 => 1 and 2 (both occurs 2 times) => modes are 1 and 2
+
+
+Application:
+	1. Central Tendencies are very useful in Handling the Missing Values in a dataset.
+
+When to Use:
+	1. Mean -> Missing values replaced with mean, if data is uniformly
+		   distributed
+	2. Median -> Missing values in dataset, if data is skewed.
+	
+	3. Mode -> Missing values in dataset, if data is skewed, missing 		   categorical values can also be replaced with mode value.
