@@ -1,0 +1,20 @@
+1. Mean Squared Error (MSE)
+	- Calculate distance between predicted and true value.
+	- It works with the Linear or ReLU activation function.
+	eg. 27.50 (true) - 25.50 (predicted) = 2.00 (loss or cost)
+	- Liner Regression
+	- Mostly used on number-based problems
+
+2. Binary Cross Entropy (BCE) (0 or 1)
+	- It measures the dissimilarity between a model's predicted probabilities and the true binary labels.
+	- It works with the Sigmoid activation function.
+	eg. 0.90 (true) - 0.85 (predicted) = 0.05 (loss)
+	- Logistic Regression
+	- Binary classifiers
+
+3. Categorical Cross Entropy (CCE) (multi class)
+	- It measures the difference between a model's predicted multiple values and the true (one-hot encoded) labels.
+	- It works with the Softmax activation function.
+	eg. (0.90)[true] - (0.70, 0.05, 0.03)[predicted] = 0.12 (loss)
+	- Image Classification
+	- LLMs (token prediction)

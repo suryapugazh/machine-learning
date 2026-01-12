@@ -1,0 +1,31 @@
+1. Sigmoid
+	Squeeze probability outcome between 0 and 1
+	eg. eg. 25.36 into 0.87
+	- Logistic Regression
+	- Binary classification
+	- (Yes/No, Spam/Not Spam)
+
+2. Tanh
+	It's like sigmoid, but output between -1 and +1
+	eg. 14.02 into -0.96
+	- RNNs
+	- Old now
+
+3. ReLU
+	It keeps positive value, make negative value to Zero
+	eg. 10.63 - Keep
+	    -2.3  - 0
+	- Hidden Layers of neural networks
+	- CNNs
+	- Transformers
+	- It's a Default activation
+
+4. SoftMax
+	- Convert all probability values (multi-class classifier) sum to 1
+	eg. 1 prob value - 0.3
+	    2 prob value - 0.6
+	    3 prob value - 0.1
+		   total - 1.0
+	- Multi-class Classification
+	- LLM output layer (next token prediction)
+	- Which word comes next?

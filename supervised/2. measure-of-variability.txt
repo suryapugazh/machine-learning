@@ -1,0 +1,11 @@
+Range
+	Set of data difference between largest and smallest values. It can give a rough idea about the distribution of dataset.
+
+Range = Max - Min
+
+Variance
+	Try to find what is the variation of individual datapoints when compare to the Mean value.
+	Try to measure how far the value is when compare to Mean.
+
+Standard Deviation:
+	Square root of Variance. SD looks at how spread out a group of numbers is from the Mean.

@@ -1,0 +1,15 @@
+Distribution -> Tells how the data are spread
+
+Normal Distribution also known Gaussian Distribution
+
+- Bell Shaped Curve
+- Most data lie in the middle i.e. Bell Curve
+
+Skewness
+
+- Data is considered skewed when curve lie over either left or right.
+- in statistical distribution
+Types:
+	1. Negatively Skewed(right skewed) - Mean, Median, Mode
+	2. Normal(no skew) - (Mean-Media-Mode -> all at single place) which is same as Normal Distribution
+	3. Positively Skewed(left skewed) - Mode, Media, Mean

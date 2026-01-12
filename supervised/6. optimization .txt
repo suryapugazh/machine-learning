@@ -1,0 +1,12 @@
+1. Gradient Descent
+	- Adjust weights to reduce error (loss)
+	- Used in all ML and DL models
+
+2. Stochastic Gradient Descent (SGD)
+	- Uses small batches
+	- Used in Neural Networks and DL
+
+3. Adam
+	- Smarter gradient descent
+	- Used in DL, Transformers, GenAI models
+	- Mostly used and default optimizer
